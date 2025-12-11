@@ -1,0 +1,17 @@
+Autosplit
+The test cases ids are as follows:
+
+TestScenario1:
+simpleFormDemoTest
+Chrome-5PRYQ-E03SR-EQPOO-SGMFQ
+Edge-2QMOA-NRZOS-ORYAR-0XBBS
+
+TestScenario2:
+sliderDemoTest
+Chrome-1EYIR-CZSS1-CXXDT-B4TU4
+Edge-TVQ23-GLCC9-2LYFV-ITLTA
+
+TestScenario3:
+FormFillingTest
+Chrome-GXOYP-0UCOD-7MICD-GRJLM
+Edge-2HIIW-OXHBR-9RZVK-XOELO
