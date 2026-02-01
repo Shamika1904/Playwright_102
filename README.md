@@ -157,9 +157,9 @@ Running the above command on the terminal will give a list of Test Scenario line
 
 Test Discovery Output:
 tests/test_4.spec.js:4
-tests/test_3.spec.js:4
-tests/test_2.spec.js:4
-tests/test_1.spec.js:4
+tests/test_3_scenario3.spec.js:4
+tests/test_2_scenario2.spec.js:4
+tests/test_1_scenario1.spec.js:4
 
 The *testRunnerCommand* contains the command that is used for triggering the test. The output fetched from the *testDiscoverer* command acts as an input to the *testRunner* command.
 
@@ -225,7 +225,7 @@ Playwright-JS js files in the 'Tests' folder contain the Test Scenario run on th
 ```yaml
 matrix:
   os: [linux]
-  methods: ['tests/test_4.spec.js:4','tests/test_3.spec.js:4','tests/test_2.spec.js:4','tests/test_1.spec.js:4']
+  methods: ['tests/test_4.spec.js:4','tests/test_3_scenario3.spec.js:4','tests/test_2_scenario2.spec.js:4','tests/test_1_scenario1.spec.js:4']
 
 ```
 

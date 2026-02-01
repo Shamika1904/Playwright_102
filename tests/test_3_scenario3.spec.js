@@ -20,43 +20,46 @@ test.describe('PlayWright Vanilla JS - 3', () => {
     const state = page.locator("#inputState");
     const zipCode = page.locator("#inputZip");
 
-    // Navigate to the Selenium Playground
-    await page.goto('https://www.lambdatest.com/selenium-playground/');
+    // Open the https://www.testmu.ai/selenium-playground/ page
+    await page.goto('https://www.testmu.ai/selenium-playground/');
     console.log("Navigated to Selenium Playground");
 
-    // Click on the 'Input Form Submit' link
+    // click on “Input Form Submit”.
     await inputFormSubmit.click();
     console.log("Clicked on 'Input Form Submit' link");
 
-    // Click submit without filling the form to check validation
+    // Click “Submit” without filling in any information in the form
     await submitButton.click();
     console.log("Clicked submit button to check form validation");
 
+    //Assert “Please fill in this field.” error message.
     page.on('dialog', async alert => {
  
       const text = alert.message();
       console.log(text);
       expect(text).toBe('Please fill out this field.');
     });
-       // Fill in the form fields
+
+    //Fill in Name, Email, and other fields.
        console.log("Filling in the form fields...");
-       await name.fill("Vrushali Sonavane");
-       await email.fill("vrushali.Sonavane@abc.com");
-       await password.fill("Vrushali@1234");
-       await company.fill("ABCD");
-       await webSiteName.fill("google");
-       await page.selectOption("//select[@name='country']", { label: "United States" }); 
-       await city.fill("Oregon");
-       await address1.fill("ABCD Blue Ribbon Sports");
-       await address2.fill("Oregon");
-       await state.fill("Oregon");
-       await zipCode.fill("97301");
+       await name.fill("Shamika Palyekar");
+       await email.fill("shamika.palyekar@abc.com");
+       await password.fill("Shamika@1234");
+       await company.fill("XYZ Pvt Ltd");
+       await webSiteName.fill("google.com");
+       await page.selectOption("//select[@name='country']", { label: "India" });
+       await city.fill("Mumbai");
+       await address1.fill("Andheri East");
+       await address2.fill("Near Metro Station");
+       await state.fill("Maharashtra");
+       await zipCode.fill("400072");
+       console.log("All form fields filled.");
 
     // Submit the form
     await submitButton.click();
     console.log("Submitted the form");
 
-   // Validate the success message “Thanks for contacting us, we will get back to you shortly.” on the screen
+   // Once submitted, validate the success message “Thanks for contacting us, we will get back to you shortly.” on the screen. get back to you shortly.” on the screen
   const successMessage = page.locator('//p[@class="success-msg hidden"]');
   await expect(successMessage).toHaveText('Thanks for contacting us, we will get back to you shortly.');
 })

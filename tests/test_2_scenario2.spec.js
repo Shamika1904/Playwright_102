@@ -7,8 +7,8 @@ test.describe('PlayWright Vanilla JS - 2', () => {
     const slider = page.locator("#slider3");
     const output = page.locator("#rangeSuccess");
 
-    // Navigate to the Selenium Playground
-    await page.goto('https://www.lambdatest.com/selenium-playground/');
+    // Open the https://www.testmu.ai/selenium-playground/ page
+    await page.goto('https://www.testmu.ai/selenium-playground/');
     console.log("Navigated to Selenium Playground");
 
     // Click on 'Drag & Drop Sliders'
@@ -20,7 +20,7 @@ test.describe('PlayWright Vanilla JS - 2', () => {
     console.log('Initial slider value:', currentValue);
 
     // Target value
-    const targetValue = 95;
+    const targetValue = 91;
 
     // Adjust slider position
     if (slider) {

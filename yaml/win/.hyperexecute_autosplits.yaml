@@ -19,8 +19,8 @@ cacheDirectories:
   - node_modules
 
 env:
-  LT_USERNAME: vrushali_sonavane   # Replace with the secret key for your username
-  LT_ACCESS_KEY: LT_ncbJk92P10qykxZsUDjeprMOqcqOTXE1BWZ2ZToSVzl5L4N  # Replace with the secret key for your access key
+  LT_USERNAME: shamikapalyekar  # Replace with the secret key for your username
+  LT_ACCESS_KEY: Rr5GW6vOWPGv4ABKWhHXpmmROLmAEUlxidzGV6RaRw9bCBdHGq  # Replace with the secret key for your access key
 testDiscovery:
   type: raw
   mode: dynamic

@@ -4,7 +4,7 @@ report: true
 mergeArtifacts: true
 matrix:
   os: [linux, win] # Define multiple operating systems
-  methods: ['tests/test_3.spec.js','tests/test_2.spec.js','tests/test_1.spec.js']
+  methods: ['tests/test_3_scenario3.spec.js','tests/test_2_scenario2.spec.js','tests/test_1_scenario1.spec.js']
 runson: ${matrix.os} # Dynamically set the OS for each matrix entry
 pre:
   - npm install
